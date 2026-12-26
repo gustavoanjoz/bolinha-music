@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.pem
+*.key
+*.mp3
+*.flac
+*.ogg
+*.wav
+.DS_Store
