@@ -10,3 +10,9 @@ node_modules/
 *.ogg
 *.wav
 .DS_Store
+
+.bolinha-library/
+*.track
+*.track.tmp
+*.mp4
+*.tar.gz
